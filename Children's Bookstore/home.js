@@ -1,6 +1,7 @@
+
+
 document.addEventListener("DOMContentLoaded", function () {
 
-    /* BURGER MENU */
 
     const menuButton = document.querySelector(".menu-toggle1");
     const navigation = document.querySelector(".nav1");
@@ -9,16 +10,8 @@ document.addEventListener("DOMContentLoaded", function () {
 
         menuButton.addEventListener("click", function () {
 
-            const isOpen = navigation.classList.toggle("is-open");
-
-            menuButton.setAttribute("aria-expanded", String(isOpen));
-
-            menuButton.setAttribute(
-                "aria-label",
-                isOpen ? "Close navigation menu" : "Open navigation menu"
-            );
-
-            menuButton.classList.toggle("is-active", isOpen);
+            navigation.classList.toggle("is-open");
+            menuButton.classList.toggle("is-active");
 
         });
 
@@ -29,9 +22,6 @@ document.addEventListener("DOMContentLoaded", function () {
 
                 navigation.classList.remove("is-open");
                 menuButton.classList.remove("is-active");
-
-                menuButton.setAttribute("aria-expanded", "false");
-                menuButton.setAttribute("aria-label", "Open navigation menu");
 
             });
 
@@ -45,9 +35,6 @@ document.addEventListener("DOMContentLoaded", function () {
                 navigation.classList.remove("is-open");
                 menuButton.classList.remove("is-active");
 
-                menuButton.setAttribute("aria-expanded", "false");
-                menuButton.setAttribute("aria-label", "Open navigation menu");
-
             }
 
         });
@@ -55,21 +42,24 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
 
-    /* SCROLL ANIMATIONS */
-
     const revealTargets = document.querySelectorAll(
-        ".quest1, .treasures1, .bestsellers1, .benefits1, .newsletter1, " +
-        ".footer1, .card1, .card2, .card3, .book1, .book2, .book3, .book4"
+        ".quest1, .treasures1, .bestsellers1, .newsletter1, " +
+        ".footer1, .card1, .card2, .card3, .book1, .book2, .book3, .book4, .book5, .book6, " +
+        ".benefits-heading1, .benefit1, .benefit2, .benefit3"
     );
 
+
     revealTargets.forEach(function (element) {
+
         element.classList.add("reveal1");
+
     });
 
 
     if ("IntersectionObserver" in window) {
 
         const revealObserver = new IntersectionObserver(
+
             function (entries, observer) {
 
                 entries.forEach(function (entry) {
@@ -85,27 +75,31 @@ document.addEventListener("DOMContentLoaded", function () {
                 });
 
             },
+
             {
                 threshold: 0.12,
                 rootMargin: "0px 0px -45px 0px"
             }
+
         );
 
 
         revealTargets.forEach(function (element) {
+
             revealObserver.observe(element);
+
         });
 
     } else {
 
         revealTargets.forEach(function (element) {
+
             element.classList.add("is-visible");
+
         });
 
     }
 
-
-    /* HERO IMAGE GROWS WHILE SCROLLING */
 
     const heroImage = document.querySelector(".hero-image1 img");
     const heroSection = document.querySelector(".hero1");
