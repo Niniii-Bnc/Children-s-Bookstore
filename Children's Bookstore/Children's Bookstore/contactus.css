@@ -1,0 +1,183 @@
+
+
+.contact-page1 {
+    width: 100%;
+    background-color: #f8f0e5;
+    background-image: url("https://www.transparenttextures.com/patterns/cream-paper.png");
+}
+
+.contact-section1 {
+    min-height: 850px;
+    width: 100%;
+    padding: 55px 20px 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+
+.contact-envelope1 {
+    margin-bottom: 40px;
+    opacity: 0;
+}
+
+
+.contact-title1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(65px, 6vw, 100px);
+    font-weight: 400;
+    color: #191919;
+    margin: 0 0 25px;
+}
+
+
+.contact-description1 {
+    max-width: 550px;
+    font-size: 22px;
+    color: #171717;
+    margin: 0 auto 58px;
+}
+
+
+.contact-card1 {
+    width: min(745px, 90%);
+    background-color: #604caf;
+    border-radius: 12px;
+    padding: 12px;
+    opacity: 0;
+    transform: translateY(65px);
+    transition:
+        opacity 1s ease,
+        transform 1s ease;
+}
+
+.contact-card-inside1 {
+    min-height: 290px;
+    border: 1.5px dashed #e8dcf3;
+    border-radius: 8px;
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 22px;
+}
+
+.contact-card-inside1 p,
+.contact-card-inside1 a {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(25px, 2.5vw, 40px);
+    font-weight: 400;
+    color: #fff7ed;
+    text-decoration: none;
+    margin: 0;
+}
+
+.contact-card-inside1 a {
+    transition: opacity 0.3s ease;
+}
+
+.contact-card-inside1 a:hover {
+    opacity: 0.7;
+}
+
+
+.fade-text1 {
+    opacity: 0;
+    transform: translateY(35px);
+    transition:
+        opacity 0.9s ease,
+        transform 0.9s ease;
+}
+
+.fade-text1.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.contact-card1.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+@media screen and (max-width: 768px) {
+
+    .contact-section1 {
+        min-height: auto;
+        padding: 55px 20px 90px;
+    }
+
+    .contact-envelope1 {
+        margin-bottom: 30px;
+    }
+
+    .contact-title1 {
+        font-size: clamp(52px, 12vw, 75px);
+        margin-bottom: 22px;
+    }
+
+    .contact-description1 {
+        font-size: 17px;
+        max-width: 450px;
+        margin-bottom: 45px;
+    }
+
+    .contact-card1 {
+        width: 100%;
+        max-width: 550px;
+    }
+
+    .contact-card-inside1 {
+        min-height: 250px;
+        padding: 25px 12px;
+        gap: 20px;
+    }
+
+    .contact-card-inside1 p,
+    .contact-card-inside1 a {
+        font-size: clamp(22px, 5.5vw, 32px);
+    }
+
+}
+
+
+@media screen and (max-width: 480px) {
+
+    .contact-section1 {
+        padding-top: 45px;
+    }
+
+    .contact-description1 {
+        font-size: 16px;
+    }
+
+    .contact-card1 {
+        padding: 8px;
+    }
+
+    .contact-card-inside1 {
+        min-height: 225px;
+        gap: 18px;
+    }
+
+    .contact-card-inside1 p,
+    .contact-card-inside1 a {
+        font-size: 21px;
+    }
+
+}
+
+
+
+@media (prefers-reduced-motion: reduce) {
+
+    .fade-text1,
+    .contact-card1 {
+        transition: none;
+        transform: none;
+        opacity: 1;
+    }
+
+}

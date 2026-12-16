@@ -1,0 +1,240 @@
+
+
+.book-page1 {
+    width: 100%;
+    display: flex;
+    align-items: stretch;
+    background: #F7EFE2;
+    color: #202020;
+}
+
+
+
+.book-photo1 {
+    width: 50%;
+    min-height: 700px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 65px 8%;
+}
+
+.book-cover1 {
+    display: block;
+    width: 100%;
+    max-width: 600px;
+    height: 620px;
+    object-fit: contain;
+}
+
+
+.book-details1 {
+    width: 50%;
+    padding: 65px 4% 70px 3%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.book-title1 {
+    font-family: 'Playfair Display';
+    font-size: 42px;
+    font-weight: 400;
+    margin: 0 0 12px;
+}
+
+.book-price1 {
+    font-family: 'DM Sans';
+    font-size: 18px;
+    margin: 0 0 35px;
+}
+
+.quantity-label1 {
+    font-family: 'DM Sans';
+    font-size: 15px;
+    margin: 0 0 12px;
+}
+
+
+.quantity-control1 {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-bottom: 35px;
+}
+
+.quantity-control1 button {
+    border: none;
+    background: transparent;
+    color: #202020;
+    font-size: 25px;
+    cursor: pointer;
+    padding: 5px;
+}
+
+.quantity-control1 button:disabled {
+    opacity: 0.3;
+    cursor: not-allowed;
+}
+
+.quantity-number1 {
+    font-family: 'DM Sans';
+    font-size: 17px;
+    min-width: 15px;
+    text-align: center;
+}
+
+
+.add-cart-button1,
+.buy-now-button1 {
+    width: 100%;
+    min-height: 52px;
+    font-family: 'DM Sans';
+    font-size: 17px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background 0.2s, color 0.2s;
+}
+
+.add-cart-button1 {
+    background: #202020;
+    color: white;
+    border: 1px solid #202020;
+    margin-bottom: 14px;
+}
+
+.add-cart-button1:hover {
+    background: #444;
+}
+
+.buy-now-button1 {
+    background: transparent;
+    color: #202020;
+    border: 1px solid #202020;
+}
+
+.buy-now-button1:hover {
+    background: #202020;
+    color: white;
+}
+
+.book-author1 {
+    font-family: 'DM Sans';
+    font-size: 18px;
+    margin: 30px 0 25px;
+}
+
+.book-message1 {
+    min-height: 20px;
+    font-family: 'DM Sans';
+    font-size: 14px;
+    margin: 0 0 12px;
+}
+
+
+.book-accordions1 {
+    width: 100%;
+}
+
+.book-accordion1 {
+    width: 100%;
+    border-bottom: 1px solid rgba(32, 32, 32, 0.45);
+}
+
+.accordion-button1 {
+    width: 100%;
+    min-height: 65px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 12px 0;
+    border: none;
+    background: transparent;
+    color: #202020;
+    font-family: 'Playfair Display';
+    font-size: 19px;
+    text-align: left;
+    cursor: pointer;
+}
+
+.accordion-symbol1 {
+    font-family: 'DM Sans';
+    font-size: 23px;
+    font-weight: 300;
+}
+
+.accordion-content1 {
+    display: none;
+    padding: 0 0 20px;
+    font-family: 'DM Sans';
+    font-size: 15px;
+}
+
+.book-accordion1.is-open1 .accordion-content1 {
+    display: block;
+}
+
+
+.book-social1 {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    margin-top: 40px;
+}
+
+.book-social1 a {
+    color: #202020;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+.book-social1 a:hover {
+    opacity: 0.6;
+}
+
+
+
+@media (max-width: 767px) {
+
+    .book-page1 {
+        flex-direction: column;
+    }
+
+    .book-photo1 {
+        width: 100%;
+        min-height: 450px;
+        padding: 35px 25px;
+    }
+
+    .book-cover1 {
+        height: 400px;
+    }
+
+    .book-details1 {
+        width: 100%;
+        padding: 25px 24px 55px;
+    }
+
+    .book-title1 {
+        font-size: 34px;
+    }
+
+    .book-price1 {
+        margin-bottom: 28px;
+    }
+
+    .book-author1 {
+        margin-top: 28px;
+    }
+
+    .accordion-button1 {
+        min-height: 60px;
+        font-size: 18px;
+    }
+
+    .book-social1 {
+        margin-top: 30px;
+    }
+
+}
